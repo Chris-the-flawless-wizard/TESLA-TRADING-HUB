@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tesla Trading Hub</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0b1120;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #0b1120;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #cc0000;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 35px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .btn-primary {
+      background-color: #cc0000;
+      color: white;
+      padding: 10px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: #a30000;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 60px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero-text h1 {
+      font-size: 52px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 span {
+      color: #cc0000;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      color: #94a3b8;
+      margin-bottom: 35px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border: 1px solid #334155;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .btn-secondary:hover {
+      border-color: #cc0000;
+      color: #cc0000;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      padding: 40px 60px 80px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .feature-card {
+      background-color: #111827;
+      border: 1px solid #1e293b;
+      border-radius: 12px;
+      padding: 25px;
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #e2e8f0;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    .icon {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">TESLA TRADING HUB</div>
+    <ul class="nav-links">
+      <li><a href="#">Markets</a></li>
+      <li><a href="#">Charts</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Learn</a></li>
+    </ul>
+    <a href="#" class="btn-primary">Get Started →</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Trade <span>Smarter.</span><br>Grow <span>Faster.</span></h1>
+      <p>Reliable market insights, advanced tools, and a secure platform designed to help you trade with confidence.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Start Trading →</a>
+        <a href="#" class="btn-secondary">Explore Markets</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <div class="icon">📈</div>
+      <h3>Real-Time Market Data</h3>
+      <p>Access live prices, trends, and insights from global markets.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🔒</div>
+      <h3>Secure & Trusted</h3>
+      <p>Bank-level security and advanced protection for your assets.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">📊</div>
+      <h3>Smart Analytics</h3>
+      <p>Powerful tools and indicators to support every trade.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🎓</div>
+      <h3>Learn & Grow</h3>
+      <p>Educational resources for all levels, from beginner to pro.</p>
+    </div>
+  </section>
+
+</body>
+</html>
